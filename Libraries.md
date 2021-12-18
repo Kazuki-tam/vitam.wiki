@@ -1,7 +1,5 @@
 ## Toggle Tab
 Tab function may help you build a toggle tab UI.
-
-### Usage
 Tab function takes advantage of WAI-ARIA mainly.
 
 ### 1. Markup HTML
