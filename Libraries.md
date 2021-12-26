@@ -1,9 +1,9 @@
 ## Micromodal.js
-Micromodal.js is a lightweight, configurable and a11y-enabled modal library written in pure JavaScript.
+Micromodal.js is a lightweight, configurable and a11y-enabled modal library written in pure JavaScript.  
 https://micromodal.vercel.app/
 
 ## Smooth Scroll
-Smooth Scroll is, without a doubt, my most popular and widely used plugin.
+Smooth Scroll is, without a doubt, my most popular and widely used plugin.  
 https://github.com/cferdinandi/smooth-scroll
 
 ## Toggle Tab - Original function
