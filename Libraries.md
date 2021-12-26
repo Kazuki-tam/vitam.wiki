@@ -48,3 +48,8 @@ import { tab } from '../../libs/tab';
 tab('sample-tab');
 ``` 
 
+If you want to specify the panel in the initial expansion state, specify the panel name in the second argument.
+
+```
+tab('sample-tab', 'panel2');
+```
